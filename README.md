@@ -28,3 +28,14 @@ src/
 ├── App.jsx
 └── main.jsx
 ```
+## Learning Concepts
+
+- React Hooks
+- Component-based structure
+- State management
+- Local storage
+- Tailwind CSS styling
+
+## Author
+
+Vijay Solanki
